@@ -1,0 +1,8 @@
+{
+  "name": "TBPHP Beauty Hardware Lab",
+  "description": "CNC aluminum barrel concentricity and screw-on thread tolerance testing documentation by TBPHP.",
+  "theme": "#0f766e",
+  "sidebar": [
+    ["Barrel Concentricity & Thread QC", "/"]
+  ]
+}
